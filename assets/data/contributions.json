@@ -1,56 +1,7 @@
 {
-  "generated": "2026-11-28T15:32:36Z",
-  "total": 426,
+  "generated": "2026-11-29T15:34:40Z",
+  "total": 427,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0,
-      "public": 0,
-      "private": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0,
-      "public": 0,
-      "private": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0,
-      "public": 0,
-      "private": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0,
-      "public": 0,
-      "private": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0,
-      "public": 0,
-      "private": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0,
-      "public": 0,
-      "private": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0,
-      "public": 0,
-      "private": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -2594,6 +2545,13 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1,
+      "level": 1,
+      "public": 1,
+      "private": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0,
       "level": 0,
       "public": 0,
